@@ -1,0 +1,15 @@
+{
+  "name": "full32_ucie_super_hard",
+  "data_rate_gt_s": 32,
+  "constraints": {
+    "ucie_baseline": true,
+    "max_area_um2": 450000,
+    "max_xt_db": -45,
+    "max_next_db": -40,
+    "max_fext_db": -55,
+    "min_insertion_loss_db": -2,
+    "max_return_loss_db": -12,
+    "target_characteristic_impedance_ohm": 6,
+    "characteristic_impedance_tolerance_ohm": 3
+  }
+}

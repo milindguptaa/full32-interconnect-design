@@ -1,0 +1,49 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors and notebooks
+.idea/
+.vscode/
+.ipynb_checkpoints/
+*.swp
+desktop.ini
+
+# Confidential or generated research data
+**/data/
+**/outputs/
+**/references/
+**/private/
+**/.local-data-root
+**/model_release/
+**/models/
+**/*.parquet
+**/*.s64p
+**/*.proc
+**/*.emxrun.log
+**/layoutemxmsg.log
+
+# Full32 experiment output
+full32-interconnect-design/results/*
+!full32-interconnect-design/results/README.md
+
+# Temporary exports
+tmp/
+*.log
+*.tmp
+
+# Local results
+/results/*
+!/results/README.md
